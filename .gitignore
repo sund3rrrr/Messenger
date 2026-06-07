@@ -1,0 +1,6 @@
+target/
+messenger.db
+*.log
+.idea/
+.vs/
+*.iml
